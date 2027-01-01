@@ -1,0 +1,13 @@
+/local/
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
+.env*
+
+# Private study notes and local reports
+/README.local.md
+/collection/
+/*.html
+/review.md
+._*
